@@ -5,7 +5,7 @@ MODNAME="selinux_filter"
 PARAM="/sys/module/${MODNAME}/parameters/rules"
 DIFFBIN="$MODDIR/bin/sepolicy-diff"
 KVER="$(uname -r)"
-BASE_DESC="无锁原生透传 SELinux 动态差异过滤（by wqhlgr）：自动对比出厂与实时策略，10 路探针隔离 App 视图，已自动关闭内置 feature 4。"
+BASE_DESC="无锁原生透传 SELinux 动态差异过滤（by wqhlgr）：自动对比出厂与实时策略，11 路探针隔离 App 视图，已自动关闭内置 feature 4。"
 
 update_desc() {
   [ -f "$PROP" ] || return 0
